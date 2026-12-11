@@ -1,0 +1,36 @@
+{
+  "updated_at": "2026-12-12T00:07:51+09:00",
+  "date": "2026-12-12",
+  "keywords": [
+    "LLM",
+    "AI 모델 공개",
+    "오픈소스 AI 모델",
+    "인공지능 대학원",
+    "AI 연구 논문"
+  ],
+  "window_hours": 48,
+  "message": null,
+  "items": [
+    {
+      "title": "튀르키예도 자국어 특화 AI 모델 공개…\"외국 AI 의존 줄인다\"",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mNkpwTDJZbUwyczhaS3FtRDR3LS1FbWo0dHpUemV1U3I0Y1otMW1fNWF4akNiN0wya1FiaEt4ODJ4bHFTUHp0NTJfUmFQdVBsdlZaSG5VYmVYeDBxLWNqSVRqaWhaNkhSbHZZ?oc=5",
+      "published": "2026-12-11T21:25+09:00",
+      "keyword": "LLM"
+    },
+    {
+      "title": "카카오, 기기서 문자·이미지·음성 이해하는 AI 모델 공개",
+      "source": "FETV",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WeldGbGN3ajh3Z0djYjVhblNrbjV0Zkc0TFJZMXk1cW94U01vbU5ENENuVDBjR0JaZmkxTHVGbmVsUHBDRTZVaWhjYUk5REV0MVRXeHJFaF9lTnk2Ynk4SDQ3ck40Rkt2?oc=5",
+      "published": "2026-12-11T09:44+09:00",
+      "keyword": "AI 모델 공개"
+    },
+    {
+      "title": "Luciole - 프랑스어를 술술 하는 오픈 LLM",
+      "source": "Korben",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45WHJiUV94VVY4RWxBWXR5SWdocDZoMXN4b1ZVNG1mMmlMbW95b0ltbGNzbHJRRzkxZTA5UjZ2M3NucEx5VWZENFF6ZjZ5Q3BRVUNiaHZ4NDFBVUNhekpsWDF4d2FUVVk?oc=5",
+      "published": "2026-12-11T19:00+09:00",
+      "keyword": "LLM"
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "updated": "2026-12-11",
+  "tags": [
+    "Efficiency",
+    "Multimodal",
+    "Reasoning·Evaluation",
+    "LLM·NLP",
+    "Safety·Alignment"
+  ],
+  "schools": [
+    "서울대",
+    "KAIST",
+    "POSTECH",
+    "고려대",
+    "연세대"
+  ],
+  "sources": {
+    "서울대": [
+      "https://gsai.snu.ac.kr/%ea%b5%90%ec%88%98%ec%a7%84-%eb%aa%a9%eb%a1%9d/"
+    ],
+    "KAIST": [
+      "https://gsai.kaist.ac.kr/people/"
+    ],
+    "POSTECH": [
+      "https://ai.postech.ac.kr/professor",
+      "https://ai.postech.ac.kr/sub030104",
+      "https://cse.postech.ac.kr/csepostech/people/faculty.do"
+    ],
+    "고려대": [
+      "https://info.korea.edu/en_info/about/fulltime_ai.do",
+      "https://info.korea.edu/en_info/research/labintro_ai.do"
+    ],
+    "연세대": [
+      "https://ai.yonsei.ac.kr/csai/member/fullProfessor.do"
+    ]
+  },
+  "labs": [
+    {
+      "id": "kaist-seal",
+      "school": "KAIST",
+      "name": "Scalable and Efficient AI Lab (SEAL)",
+      "url": "https://sehoonkim.org",
+      "fields": "AI Systems, Efficient AI, Large Language Models",
+      "tags": [
+        "Efficiency",
+        "LLM·NLP"
+      ]
+    },
+    {
+      "id": "kaist-coco",
+      "school": "KAIST",
+      "name": "Computation & Cognition Lab (COCO)",
+      "url": "https://hyunw.kim",
+      "fields": "Language Model, Reasoning, Cognition, Social Intelligence",
+      "tags": [
+        "LLM·NLP",
+        "Reasoning·Evaluation"
+      ]
+    },
+    {
+      "id": "kaist-stai",
+      "school": "KAIST",
+      "name": "Scalable Trustworthy AI Lab (STAI)",
+      "url": "http://stai-lab.org",
+      "fields": "Agentic AI, Trustworthy AI, AI Safety",
+      "tags": [
+        "Safety·Alignment"
+      ]
+    },
+    {
+      "id": "kaist-uilab",
+      "school": "KAIST",
+      "name": "Users & Information Lab",
+      "url": "http://uilab.kr",
+      "fields": "Natural Language Processing",
+      "tags": [
+        "LLM·NLP"
+      ]
+    },
+    {
+      "id": "kaist-ivylab",
+      "school": "KAIST",
+      "name": "IVYLab & IVLLab",
+      "url": "https://www.ivylab.kaist.ac.kr/ivylab-ivllab",
+      "fields": "Multimodal learning (vision, speech, language), Computer Vision and Multimedia",
+      "tags": [
+        "Multimodal"
+      ]
+    },
+    {
+      "id": "kaist-ami",
+      "school": "KAIST",
+      "name": "Advanced Machine Intelligence Lab (AMI)",
+      "url": "https://ami.kaist.ac.kr",
+      "fields": "Multi-modal learning, Computer Vision, Graphics, Audio and speech processing, Machine Learning",
+      "tags": [
+        "Multimodal"
+      ]
+    },
+    {
+      "id": "kaist-nss",
+      "school": "KAIST",
+      "name": "Network and System Security Lab (NSS)",
+      "url": "http://nss.kaist.ac.kr/",
+      "fields": "AI Safety, Cyber Threat Intelligence, System Security",
+      "tags": [
+        "Safety·Alignment"
+      ]
+    },
+    {
+      "id": "snu-ldi",
+      "school": "서울대",
+      "name": "Language and Data Intelligence Lab",
+      "url": "https://seungwonh.github.io",
+      "fields": "NLP, Web Search, Data/Knowledge Intelligence",
+      "tags": [
+        "LLM·NLP"
+      ]
+    },
+    {
+      "id": "snu-milab",
+      "school": "서울대",
+      "name": "Machine Intelligence Lab (MILAB)",
+      "url": "http://milab.snu.ac.kr",
+      "fields": "자연어 처리, 머신러닝",
+      "tags": [
+        "LLM·NLP"
+      ]
+    },
+    {
+      "id": "snu-pi",
+      "school": "서울대",
+      "name": "SNU PI Lab",
+      "url": "https://pi.snu.ac.kr/",
+      "fields": "Natural Language Processing, Social Commonsense Reasoning, Language Grounding with Vision, Multimodal Perception & Reasoning",
+      "tags": [
+        "LLM·NLP",
+        "Reasoning·Evaluation",
+        "Multimodal"
+      ]
+    },
+    {
+      "id": "snu-vl",
+      "school": "서울대",
+      "name": "Vision & Learning Lab",
+      "url": "http://vision.snu.ac.kr/",
+      "fields": "컴퓨터비전, 자연어처리",
+      "tags": [
+        "LLM·NLP"
+      ]
+    },
+    {
+      "id": "snu-cml",
+      "school": "서울대",
+      "name": "Cognitive Machine Learning Lab",
+      "url": "http://cml.snu.ac.kr",
+      "fields": "머신러닝(자연어처리 Alignment, 강화학습, 신뢰가능한 AI), 양자머신러닝",
+      "tags": [
+        "LLM·NLP",
+        "Safety·Alignment"
+      ]
+    },
+    {
+      "id": "snu-vlsi",
+      "school": "서울대",
+      "name": "SNU VLSI Lab",
+      "url": "http://vlsi.snu.ac.kr",
+      "fields": "뉴럴 네트워크 경량화, 딥러닝 가속기 회로 설계",
+      "tags": [
+        "Efficiency"
+      ]
+    },
+    {
+      "id": "snu-dsba",
+      "school": "서울대",
+      "name": "Data Science & Business Analytics Lab (DSBA)",
+      "url": "http://dsba.snu.ac.kr/",
+      "fields": "산업 데이터 애널리틱스, 멀티모달(시계열/자연어/비전) 인공지능",
+      "tags": [
+        "Multimodal",
+        "LLM·NLP"
+      ]
+    },
+    {
+      "id": "snu-aidas",
+      "school": "서울대",
+      "name": "AIDAS Research Lab",
+      "url": "https://sites.google.com/view/jydo/home",
+      "fields": "생성형 AI, 머신러닝, 자연어/비전 처리, 빅데이터/AI 시스템",
+      "tags": [
+        "LLM·NLP"
+      ]
+    },
+    {
+      "id": "postech-nlp",
+      "school": "POSTECH",
+      "name": "Natural Language Processing Lab",
+      "url": "https://nlp.postech.ac.kr",
+      "fields": "Natural Language Processing, Multimodal Learning",
+      "tags": [
+        "LLM·NLP",
+        "Multimodal"
+      ]
+    },
+    {
+      "id": "postech-ml",
+      "school": "POSTECH",
+      "name": "Machine Learning Lab",
+      "url": "https://ml.postech.ac.kr/",
+      "fields": "Efficient AI, HW/SW Co-design / Trustworthy Machine Learning, Computer Security",
+      "tags": [
+        "Efficiency",
+        "Safety·Alignment"
+      ]
+    },
+    {
+      "id": "postech-haiv",
+      "school": "POSTECH",
+      "name": "Human-AI Interaction and Visualization Lab (HAIV)",
+      "url": "https://sites.google.com/view/haiv/",
+      "fields": "Data Science, LLMs, Visualization, HCI, Social Computing/Science",
+      "tags": [
+        "LLM·NLP"
+      ]
+    },
+    {
+      "id": "korea-dilab",
+      "school": "고려대",
+      "name": "Data Intelligence Lab",
+      "url": "http://dilab.korea.ac.kr",
+      "fields": "Natural Language Processing, Deep Learning, Data Science",
+      "tags": [
+        "LLM·NLP"
+      ]
+    },
+    {
+      "id": "korea-eil",
+      "school": "고려대",
+      "name": "Efficient Inference and Learning Lab",
+      "url": "https://eil-research.github.io/",
+      "fields": "(공식 목록에 분야 미기재 — 연구실 이름 기준)",
+      "tags": [
+        "Efficiency"
+      ]
+    },
+    {
+      "id": "korea-tail",
+      "school": "고려대",
+      "name": "Trustworthy AI Lab (TAIL)",
+      "url": "https://tail.korea.ac.kr/",
+      "fields": "(공식 목록에 분야 미기재 — 연구실 이름 기준)",
+      "tags": [
+        "Safety·Alignment"
+      ]
+    },
+    {
+      "id": "korea-utl",
+      "school": "고려대",
+      "name": "Universal Transfer Learning Lab (UTL)",
+      "url": "https://utl.korea.ac.kr/",
+      "fields": "Transfer learning across vision, multimodal and NLP (연구실 소개 페이지)",
+      "tags": [
+        "Multimodal",
+        "LLM·NLP"
+      ]
+    },
+    {
+      "id": "korea-vgi",
+      "school": "고려대",
+      "name": "Visual & General Intelligence Lab (VGI)",
+      "url": "http://vgi.korea.ac.kr",
+      "fields": "Adaptive learning, generative AI, multimodal AI, machine unlearning, embodied AI (연구실 소개 페이지)",
+      "tags": [
+        "Multimodal"
+      ]
+    },
+    {
+      "id": "korea-slp",
+      "school": "고려대",
+      "name": "SLP Lab",
+      "url": "https://slpl.korea.ac.kr/home/",
+      "fields": "(공식 목록에 분야 미기재 — 연구실 홈페이지 기준 음성·언어 처리)",
+      "tags": [
+        "LLM·NLP"
+      ]
+    },
+    {
+      "id": "yonsei-lang",
+      "school": "연세대",
+      "name": "언어 및 범용인공지능 연구실",
+      "url": "https://langlab.yonsei.ac.kr/",
+      "fields": "초거대언어모델, 자연어처리, 대화에이전트, 범용인공지능",
+      "tags": [
+        "LLM·NLP"
+      ]
+    },
+    {
+      "id": "yonsei-lml",
+      "school": "연세대",
+      "name": "언어 기계 학습 연구실",
+      "url": "https://sites.google.com/view/jaehyungkim",
+      "fields": "기계 학습, 자연어처리, 언어모델",
+      "tags": [
+        "LLM·NLP"
+      ]
+    },
+    {
+      "id": "yonsei-dli",
+      "school": "연세대",
+      "name": "데이터인텔리전스 연구실",
+      "url": "https://dli.yonsei.ac.kr",
+      "fields": "데이터마이닝, 텍스트마이닝, 자연어처리, 정보검색, 추천시스템",
+      "tags": [
+        "LLM·NLP"
+      ]
+    },
+    {
+      "id": "yonsei-icl",
+      "school": "연세대",
+      "name": "인터넷컴퓨팅 연구실",
+      "url": "https://icl.yonsei.ac.kr/",
+      "fields": "지식 그래프, 그래프 표현 학습 및 추론, 추천 시스템, 대화 모델",
+      "tags": [
+        "Reasoning·Evaluation"
+      ]
+    },
+    {
+      "id": "yonsei-toc",
+      "school": "연세대",
+      "name": "계산이론 연구실",
+      "url": "https://toc.yonsei.ac.kr/",
+      "fields": "계산이론, 오토마타, 알고리즘, 정보검색, 자연어 처리, 뉴럴-심볼릭 연산",
+      "tags": [
+        "LLM·NLP"
+      ]
+    },
+    {
+      "id": "yonsei-edge",
+      "school": "연세대",
+      "name": "Edge AI 연구실",
+      "url": "https://sites.google.com/view/djhan930",
+      "fields": "분산/연합학습, 온디바이스 AI, 신뢰가능한 AI, 효율적인 AI",
+      "tags": [
+        "Efficiency",
+        "Safety·Alignment"
+      ]
+    },
+    {
+      "id": "yonsei-sc",
+      "school": "연세대",
+      "name": "소프트컴퓨팅 연구실",
+      "url": "https://sclab.yonsei.ac.kr/",
+      "fields": "하이브리드 딥러닝, 뉴로-심볼릭 결합 인공지능, Trustworthy AI, 딥러닝 응용",
+      "tags": [
+        "Safety·Alignment"
+      ]
+    },
+    {
+      "id": "yonsei-mais",
+      "school": "연세대",
+      "name": "모바일 인공지능 및 시스템 연구실",
+      "url": "https://mais.yonsei.ac.kr/",
+      "fields": "모바일 시스템, 온디바이스 AI, 몰입형 컴퓨팅, 에너지 최적화, 크로스 디바이스 컴퓨팅, 운영체제",
+      "tags": [
+        "Efficiency"
+      ]
+    },
+    {
+      "id": "yonsei-mobed",
+      "school": "연세대",
+      "name": "모바일임베디드시스템 연구실",
+      "url": "https://mobed.yonsei.ac.kr/index.php?mid=Homepage",
+      "fields": "운영체제, 모바일 컴퓨팅, On-device AI, 크로스디바이스 Web, Batteryless 시스템, 기계학습 기반 시스템 최적화",
+      "tags": [
+        "Efficiency"
+      ]
+    },
+    {
+      "id": "yonsei-hdi",
+      "school": "연세대",
+      "name": "휴먼-데이터 인터렉션 연구실",
+      "url": "https://dhkim16.github.io/",
+      "fields": "휴먼-컴퓨터 인터랙션, 휴먼-데이터 인터랙션, 휴먼-AI 인터랙션, 데이터 시각화, 멀티모달 인터랙션, 메타버스",
+      "tags": [
+        "Multimodal"
+      ]
+    }
+  ]
+}

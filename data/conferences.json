@@ -1,0 +1,81 @@
+{
+  "updated": "2026-12-11",
+  "timezone_note": "마감은 모두 AoE(UTC-12) 23:59 기준. 한국시간으로는 다음날 20:59",
+  "events": [
+    {
+      "id": "naacl27-commit",
+      "conf": "NAACL 2027",
+      "kind": "commitment",
+      "title": "NAACL 2027 commitment 마감",
+      "date": "2026-12-23T23:59:00-12:00",
+      "kst": "2026-12-24 20:59",
+      "source": "https://2027.naacl.org/calls/main_conference_papers/"
+    },
+    {
+      "id": "acl27-arr",
+      "conf": "ACL 2027",
+      "kind": "submission",
+      "title": "ACL 2027 투고 마감 (ARR 1월 사이클)",
+      "date": "2027-01-04T23:59:00-12:00",
+      "kst": "2027-01-05 20:59",
+      "source": "https://2027.aclweb.org/"
+    },
+    {
+      "id": "naacl27-notify",
+      "conf": "NAACL 2027",
+      "kind": "notification",
+      "title": "NAACL 2027 결과 발표",
+      "date": "2027-02-10",
+      "kst": null,
+      "source": "https://2027.naacl.org/calls/main_conference_papers/"
+    },
+    {
+      "id": "acl27-commit",
+      "conf": "ACL 2027",
+      "kind": "commitment",
+      "title": "ACL 2027 commitment 마감",
+      "date": "2027-03-15T23:59:00-12:00",
+      "kst": "2027-03-16 20:59",
+      "source": "https://2027.aclweb.org/"
+    },
+    {
+      "id": "acl27-notify",
+      "conf": "ACL 2027",
+      "kind": "notification",
+      "title": "ACL 2027 결과 발표",
+      "date": "2027-05-07",
+      "kst": null,
+      "source": "https://2027.aclweb.org/"
+    },
+    {
+      "id": "naacl27-conf",
+      "conf": "NAACL 2027",
+      "kind": "conference",
+      "title": "NAACL 2027 학회 (San Francisco)",
+      "date": "2027-06-01",
+      "end": "2027-06-05",
+      "kst": null,
+      "source": "https://2027.naacl.org/calls/main_conference_papers/"
+    },
+    {
+      "id": "acl27-conf",
+      "conf": "ACL 2027",
+      "kind": "conference",
+      "title": "ACL 2027 학회 (Kyoto)",
+      "date": "2027-08-17",
+      "end": "2027-08-22",
+      "kst": null,
+      "source": "https://2027.aclweb.org/"
+    },
+    {
+      "id": "emnlp27-tba",
+      "conf": "EMNLP 2027",
+      "kind": "tba",
+      "title": "EMNLP 2027 마감 미발표",
+      "date": null,
+      "kst": null,
+      "note": "2027년 11월 초, 멕시코 또는 중앙아메리카 개최 예정(잠정). 투고 마감은 아직 발표 안 됨",
+      "source": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027"
+    }
+  ]
+}
