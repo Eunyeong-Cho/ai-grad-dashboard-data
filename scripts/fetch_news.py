@@ -40,6 +40,12 @@ def rss_url(query: str) -> str:
     return f"https://news.google.com/rss/search?q={q}&hl=ko&gl=KR&ceid=KR:ko"
 
 
+def to_web_link(link: str) -> str:
+    """RSS 피드용 주소(news.google.com/rss/articles/…)는 새 탭에서 깨질 때가 있어서
+    구글 뉴스 일반 웹페이지 주소(news.google.com/articles/…)로 바꿔 저장한다. (12/12 P09)"""
+    return link.replace("news.google.com/rss/articles/", "news.google.com/articles/", 1)
+
+
 def fetch(query: str) -> list[dict]:
     req = urllib.request.Request(rss_url(query), headers={"User-Agent": USER_AGENT})
     try:
@@ -65,6 +71,7 @@ def fetch(query: str) -> list[dict]:
             published = parsedate_to_datetime(pub).astimezone(KST)
         except (TypeError, ValueError):
             continue
+        link = to_web_link(link)
         # Google News 제목은 "제목 - 언론사" 형태라 뒤의 언론사 이름을 떼어낸다
         if source and title.endswith(" - " + source):
             title = title[: -len(" - " + source)].strip()
@@ -165,7 +172,7 @@ def main() -> int:
     history = load_json(HISTORY_PATH, {"shown": []})
     cutoff = (now.date() - timedelta(days=HISTORY_DAYS)).isoformat()
     # 오늘 이미 고른 것은 다시 고를 수 있게(같은 날 재실행 대비), 어제까지 보여준 것만 제외
-    past = [h for h in history["shown"] if cutoff <= h["date"] < today]
+    past = [dict(h, url=to_web_link(h["url"])) for h in history["shown"] if cutoff <= h["date"] < today]
     seen_keys = {h["key"] for h in past}
     seen_urls = {h["url"] for h in past}
     seen_titles = [h.get("title", "") for h in past]
