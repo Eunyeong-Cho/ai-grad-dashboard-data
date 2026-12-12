@@ -1,36 +1,51 @@
 {
-  "updated_at": "2026-12-12T14:51:16+09:00",
+  "updated_at": "2026-12-12T21:53:55+09:00",
   "date": "2026-12-12",
   "keywords": [
     "LLM",
-    "AI 모델 공개",
-    "오픈소스 AI 모델",
-    "인공지능 대학원",
-    "AI 연구 논문"
+    "언어모델",
+    "대학원",
+    "논문",
+    "오픈소스",
+    "멀티모달",
+    "모델",
+    "연구",
+    "공개",
+    "출시",
+    "추론",
+    "에이전트"
+  ],
+  "sources": [
+    "AI타임스",
+    "블로터",
+    "연합뉴스",
+    "인공지능신문",
+    "전자신문",
+    "한국경제"
   ],
   "window_hours": 48,
   "message": null,
   "items": [
     {
-      "title": "튀르키예도 자국어 특화 AI 모델 공개…\"외국 AI 의존 줄인다\"",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/articles/CBMia0FVX3lxTE5mNkpwTDJZbUwyczhaS3FtRDR3LS1FbWo0dHpUemV1U3I0Y1otMW1fNWF4akNiN0wya1FiaEt4ODJ4bHFTUHp0NTJfUmFQdVBsdlZaSG5VYmVYeDBxLWNqSVRqaWhaNkhSbHZZ?oc=5",
-      "published": "2026-12-11T21:25+09:00",
-      "keyword": "LLM"
+      "title": "실명 예방 돕는 AI, 당뇨망막병증 검사 100만건 돌파…구글, 의료 AI 연구 10년 성과 공개",
+      "source": "인공지능신문",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43197",
+      "published": "2026-12-12T12:27+09:00",
+      "keyword": "연구"
     },
     {
-      "title": "구글 딥마인드, 합성망 과부하 31% 낮춘 AI 모델 공개",
-      "source": "토큰포스트",
-      "url": "https://news.google.com/articles/CBMiUEFVX3lxTE03MWp6WXZoVWRnNVdXZ1owQ3k1VnYxeDk1LThTNS1iX3ZLVjJSeFVqZ3k5MTdLRXpxU25rRjR6d2VRcTZxdnRLTGIyRTZLNlVE0gFWQVVfeXFMTjhTLUtUN3pWUS1vVFVwT2N2OWF0NVEtZ2NpdUJwX2VoQWlNY3NBaHFWbGk5VVZZb3lnTkhHWW5JYWVNN3NtRzhRdDlrQWRZTkNNbENnZUE?oc=5",
-      "published": "2026-12-12T13:35+09:00",
-      "keyword": "AI 모델 공개"
+      "title": "IBM·레드햇, AI로 미공개 오픈소스 보안 취약점 1000건 이상 찾아 해결…소프트웨어 공급망 보안 강화",
+      "source": "인공지능신문",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43174",
+      "published": "2026-12-11T12:31+09:00",
+      "keyword": "오픈소스"
     },
     {
-      "title": "오픈AI, 새 AI 모델 공개…24시간 넘게 자율 작업",
-      "source": "SBS Biz",
-      "url": "https://news.google.com/articles/CBMiU0FVX3lxTE5WdjRteVM2ZThNc1U3OElFelZqX0lVOGJMc3BQS01hRGxpbUNlVl9ncERYUEVQZHBlMm80dVVfYVduazhsdUVBVmlvZnE2M2xORnB30gFYQVVfeXFMTktOLXBKaVVnRlZlWG5XOC10Vm9FdndQblAxdTZzN1Y1ZlRiQk90ekZvYkJXRUV3X1BLRlJrMFBXNklpd2hFTWJHcDhPUnlwbTJERjRNVHVpVA?oc=5",
-      "published": "2026-12-12T10:50+09:00",
-      "keyword": "AI 모델 공개"
+      "title": "오픈AI, 24시간 작업·영상 이해하는 'GPT-6.3 아스트라' 공개",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261212000014",
+      "published": "2026-12-12T09:55+09:00",
+      "keyword": "공개"
     }
   ]
 }
