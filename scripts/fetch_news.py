@@ -135,6 +135,11 @@ def main() -> int:
     now = datetime.now(KST)
     today = now.date().isoformat()
 
+    # 예약 실행은 하루 두 번(본 실행 + 백업) 걸려 있음. 오늘 뉴스가 이미 있으면 백업은 건너뜀
+    if "--skip-if-today" in sys.argv and load_json(NEWS_PATH, {}).get("date") == today:
+        print(f"오늘({today}) 뉴스가 이미 있어서 건너뜀")
+        return 0
+
     collected: dict[str, dict] = {}
     ok_queries = 0
     for i, q in enumerate(KEYWORDS):

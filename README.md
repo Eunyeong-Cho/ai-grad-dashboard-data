@@ -4,7 +4,7 @@ Bolt.new로 만든 웹앱이 읽어 가는 데이터 파일을 모아 두는 곳
 
 | 파일 | 내용 | 갱신 방법 |
 |---|---|---|
-| `data/news.json` | 오늘의 AI 뉴스 3건 (제목·언론사·링크·발행 시각) | GitHub Actions가 매일 한국시간 07:00에 자동 갱신 |
+| `data/news.json` | 오늘의 AI 뉴스 3건 (제목·언론사·링크·발행 시각) | GitHub Actions가 매일 한국시간 07:17에 자동 갱신 (08:43 백업) |
 | `data/news_history.json` | 이미 보여준 기사 목록 (최근 14일, 같은 기사 반복 방지용) | 위와 같음 |
 | `data/labs.json` | 서울대·KAIST·POSTECH·고려대·연세대 AI 연구실 목록과 분야 태그 | 공식 교수진 페이지 기준으로 직접 정리 (기준일 표시) |
 | `data/conferences.json` | ACL·EMNLP·NAACL 마감 일정 | 각 학회 공식 페이지 기준으로 직접 정리 |

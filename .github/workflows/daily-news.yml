@@ -2,8 +2,10 @@ name: daily-news
 
 on:
   schedule:
-    - cron: "0 22 * * *"   # 매일 한국시간 07:00 (UTC 22:00). GitHub 사정으로 몇십 분 늦을 수 있음
-  workflow_dispatch:        # Actions 탭에서 수동 실행 가능
+    # 12/12 07:00(정각) 예약 실행이 GitHub 쪽에서 건너뛰어짐 → 붐비는 정각을 피하고 백업 시각 추가
+    - cron: "17 22 * * *"   # 매일 한국시간 07:17 (UTC 22:17)
+    - cron: "43 23 * * *"   # 백업: 한국시간 08:43. 오늘 뉴스가 이미 있으면 건너뜀
+  workflow_dispatch:        # Actions 탭에서 수동 실행 가능 (항상 새로 고름)
 
 permissions:
   contents: write
@@ -17,7 +19,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Fetch news
-        run: python scripts/fetch_news.py
+        run: python scripts/fetch_news.py ${{ github.event_name == 'schedule' && '--skip-if-today' || '' }}
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
