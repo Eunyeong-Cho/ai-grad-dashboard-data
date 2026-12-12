@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T00:16:17+09:00",
+  "updated_at": "2026-12-12T14:51:16+09:00",
   "date": "2026-12-12",
   "keywords": [
     "LLM",
@@ -19,18 +19,18 @@
       "keyword": "LLM"
     },
     {
-      "title": "카카오, 자체 온디바이스 AI 모델 공개…한국어 이미지·음성 성능 네이버·크래프톤 앞서",
-      "source": "중앙이코노미뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xUXkwQThUWVNBT0JnWkNDVjczNHVlUFo5R2x5WnA2cDM1aWsxaGlqOUtYN1JocXU1QTNrSFRWWG5HTmhsQnRtb25PcklhVnlWZVp6WkFXbTFXOWtDeVRZVHEwUUVqNEFrM3R3MWM1UHhjUQ?oc=5",
-      "published": "2026-12-11T10:00+09:00",
+      "title": "구글 딥마인드, 합성망 과부하 31% 낮춘 AI 모델 공개",
+      "source": "토큰포스트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03MWp6WXZoVWRnNVdXZ1owQ3k1VnYxeDk1LThTNS1iX3ZLVjJSeFVqZ3k5MTdLRXpxU25rRjR6d2VRcTZxdnRLTGIyRTZLNlVE0gFWQVVfeXFMTjhTLUtUN3pWUS1vVFVwT2N2OWF0NVEtZ2NpdUJwX2VoQWlNY3NBaHFWbGk5VVZZb3lnTkhHWW5JYWVNN3NtRzhRdDlrQWRZTkNNbENnZUE?oc=5",
+      "published": "2026-12-12T13:35+09:00",
       "keyword": "AI 모델 공개"
     },
     {
-      "title": "Luciole - 프랑스어를 술술 하는 오픈 LLM",
-      "source": "Korben",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45WHJiUV94VVY4RWxBWXR5SWdocDZoMXN4b1ZVNG1mMmlMbW95b0ltbGNzbHJRRzkxZTA5UjZ2M3NucEx5VWZENFF6ZjZ5Q3BRVUNiaHZ4NDFBVUNhekpsWDF4d2FUVVk?oc=5",
-      "published": "2026-12-11T19:00+09:00",
-      "keyword": "LLM"
+      "title": "오픈AI, 새 AI 모델 공개…24시간 넘게 자율 작업",
+      "source": "SBS Biz",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WdjRteVM2ZThNc1U3OElFelZqX0lVOGJMc3BQS01hRGxpbUNlVl9ncERYUEVQZHBlMm80dVVfYVduazhsdUVBVmlvZnE2M2xORnB30gFYQVVfeXFMTktOLXBKaVVnRlZlWG5XOC10Vm9FdndQblAxdTZzN1Y1ZlRiQk90ekZvYkJXRUV3X1BLRlJrMFBXNklpd2hFTWJHcDhPUnlwbTJERjRNVHVpVA?oc=5",
+      "published": "2026-12-12T10:50+09:00",
+      "keyword": "AI 모델 공개"
     }
   ]
 }
