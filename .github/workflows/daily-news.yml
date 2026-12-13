@@ -1,14 +1,34 @@
 name: daily-news
+# 실행 목록에서 누가 실행했는지 보이게: daily-news (manual) / (cron-job.org) / (schedule)
+run-name: "daily-news (${{ github.event_name == 'workflow_dispatch' && inputs.trigger || github.event_name }})"
 
 on:
+  # GitHub 자체 예약. 12/12·12/13 세 번 모두 실행 기록이 0건이라 믿지 않음 (P07).
+  # 지우지 않고 보조로 남겨 둠. 돌게 되더라도 그날 뉴스가 있으면 건너뛰어서 겹치지 않음
   schedule:
-    # 12/12 07:00(정각) 예약 실행이 GitHub 쪽에서 건너뛰어짐 → 붐비는 정각을 피하고 백업 시각 추가
-    - cron: "17 22 * * *"   # 매일 한국시간 07:17 (UTC 22:17)
-    - cron: "43 23 * * *"   # 백업: 한국시간 08:43. 오늘 뉴스가 이미 있으면 건너뜀
-  workflow_dispatch:        # Actions 탭에서 수동 실행 가능 (항상 새로 고름)
+    - cron: "17 22 * * *"   # 한국시간 07:17
+    - cron: "43 23 * * *"   # 한국시간 08:43
+  # 실제 매일 실행은 외부 예약 서비스(cron-job.org)가 이 수동 실행을 API로 호출함
+  workflow_dispatch:
+    inputs:
+      trigger:
+        description: "누가 실행했는지 (manual / cron-job.org)"
+        required: false
+        default: "manual"
+        type: string
+      skip_if_today:
+        description: "오늘 뉴스가 이미 있으면 건너뛰기 (예약 실행용 true)"
+        required: false
+        default: "false"
+        type: string
 
 permissions:
   contents: write
+
+# 실행이 겹치면 하나씩 차례로 (동시에 push하다 충돌하지 않게)
+concurrency:
+  group: daily-news
+  cancel-in-progress: false
 
 jobs:
   fetch:
@@ -19,7 +39,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Fetch news
-        run: python scripts/fetch_news.py ${{ github.event_name == 'schedule' && '--skip-if-today' || '' }}
+        run: python scripts/fetch_news.py ${{ (github.event_name == 'schedule' || inputs.skip_if_today == 'true') && '--skip-if-today' || '' }}
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
@@ -28,6 +48,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "변경 없음"
           else
-            git commit -m "news: $(TZ=Asia/Seoul date +%F)"
+            git commit -m "news: $(TZ=Asia/Seoul date +%F) (${{ github.event_name == 'workflow_dispatch' && inputs.trigger || github.event_name }})"
+            git pull --rebase origin main
             git push
           fi
