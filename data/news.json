@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T21:54:51+09:00",
-  "date": "2026-12-12",
+  "updated_at": "2026-12-13T17:20:31+09:00",
+  "date": "2026-12-13",
   "keywords": [
     "LLM",
     "언어모델",
@@ -27,24 +27,24 @@
   "message": null,
   "items": [
     {
-      "title": "실명 예방 돕는 AI, 당뇨망막병증 검사 100만건 돌파…구글, 의료 AI 연구 10년 성과 공개",
+      "title": "스마트폰 앱도 AI가 대신 조작한다…앱브릿지, 모바일 AI 에이전트 공개",
       "source": "인공지능신문",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43197",
-      "published": "2026-12-12T12:27+09:00",
-      "keyword": "연구"
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43204",
+      "published": "2026-12-13T15:47+09:00",
+      "keyword": "공개"
     },
     {
-      "title": "IBM·레드햇, AI로 미공개 오픈소스 보안 취약점 1000건 이상 찾아 해결…소프트웨어 공급망 보안 강화",
-      "source": "인공지능신문",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43174",
-      "published": "2026-12-11T12:31+09:00",
-      "keyword": "오픈소스"
-    },
-    {
-      "title": "오픈AI, 24시간 작업·영상 이해하는 'GPT-6.3 아스트라' 공개",
+      "title": "AI 에이전트에 기업 부담 커져…접근 차단에 API 보안 부상",
       "source": "전자신문",
-      "url": "https://www.etnews.com/20261212000014",
-      "published": "2026-12-12T09:55+09:00",
+      "url": "https://www.etnews.com/20261213000046",
+      "published": "2026-12-13T17:00+09:00",
+      "keyword": "에이전트"
+    },
+    {
+      "title": "사카나 AI, 물리 데이터로 시뮬레이터 직접 만드는 AI 공개",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218390",
+      "published": "2026-12-13T15:36+09:00",
       "keyword": "공개"
     }
   ]
