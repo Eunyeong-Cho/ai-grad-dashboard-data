@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T17:20:31+09:00",
-  "date": "2026-12-13",
+  "updated_at": "2026-12-14T15:46:01+09:00",
+  "date": "2026-12-14",
   "keywords": [
     "LLM",
     "언어모델",
@@ -27,25 +27,25 @@
   "message": null,
   "items": [
     {
-      "title": "스마트폰 앱도 AI가 대신 조작한다…앱브릿지, 모바일 AI 에이전트 공개",
+      "title": "팀네이버, AI 추론 효율부터 안전성까지 기술 혁신…세계 최고 AI 학회 뉴립스서 논문 8편 채택",
       "source": "인공지능신문",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43204",
-      "published": "2026-12-13T15:47+09:00",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43211",
+      "published": "2026-12-14T10:29+09:00",
+      "keyword": "논문"
+    },
+    {
+      "title": "네이버·카카오 만난 개인정보위, AI 에이전트 지침 연말 공개[현장+]",
+      "source": "블로터",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=681274",
+      "published": "2026-12-14T13:24+09:00",
       "keyword": "공개"
     },
     {
-      "title": "AI 에이전트에 기업 부담 커져…접근 차단에 API 보안 부상",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261213000046",
-      "published": "2026-12-13T17:00+09:00",
-      "keyword": "에이전트"
-    },
-    {
-      "title": "사카나 AI, 물리 데이터로 시뮬레이터 직접 만드는 AI 공개",
+      "title": "SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택",
       "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218390",
-      "published": "2026-12-13T15:36+09:00",
-      "keyword": "공개"
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218393",
+      "published": "2026-12-13T18:05+09:00",
+      "keyword": "논문"
     }
   ]
 }
