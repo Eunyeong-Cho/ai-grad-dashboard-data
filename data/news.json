@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T15:46:01+09:00",
-  "date": "2026-12-14",
+  "updated_at": "2026-12-15T07:17:09+09:00",
+  "date": "2026-12-15",
   "keywords": [
     "LLM",
     "언어모델",
@@ -27,25 +27,25 @@
   "message": null,
   "items": [
     {
-      "title": "팀네이버, AI 추론 효율부터 안전성까지 기술 혁신…세계 최고 AI 학회 뉴립스서 논문 8편 채택",
-      "source": "인공지능신문",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43211",
-      "published": "2026-12-14T10:29+09:00",
-      "keyword": "논문"
-    },
-    {
-      "title": "네이버·카카오 만난 개인정보위, AI 에이전트 지침 연말 공개[현장+]",
-      "source": "블로터",
-      "url": "https://www.bloter.net/news/articleView.html?idxno=681274",
-      "published": "2026-12-14T13:24+09:00",
-      "keyword": "공개"
-    },
-    {
-      "title": "SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택",
+      "title": "[AI 모델 신작] 아이디오그램의 이미지 모델·자이프라의 확산 LLM 등 5종",
       "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218393",
-      "published": "2026-12-13T18:05+09:00",
-      "keyword": "논문"
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218439",
+      "published": "2026-12-14T16:25+09:00",
+      "keyword": "LLM"
+    },
+    {
+      "title": "스마트폰 앱 직접 조작하는 AI 비서…메멘토AI, 모바일 AI 에이전트 ‘클릭’ 출시",
+      "source": "인공지능신문",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43216",
+      "published": "2026-12-14T18:57+09:00",
+      "keyword": "출시"
+    },
+    {
+      "title": "아모데이 \"출시하기에 너무 위험한 AI 모델은 아직 없어\"",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218442",
+      "published": "2026-12-14T17:50+09:00",
+      "keyword": "모델"
     }
   ]
 }
