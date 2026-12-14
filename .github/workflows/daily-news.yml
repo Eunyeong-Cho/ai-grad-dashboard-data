@@ -1,18 +1,18 @@
 name: daily-news
-# 실행 목록에서 누가 실행했는지 보이게: daily-news (manual) / (cron-job.org) / (schedule)
+# 실행 목록에서 누가 실행했는지 보이게: daily-news (manual) / (lab-server) / (schedule)
 run-name: "daily-news (${{ github.event_name == 'workflow_dispatch' && inputs.trigger || github.event_name }})"
 
 on:
-  # GitHub 자체 예약. 12/12·12/13 세 번 모두 실행 기록이 0건이라 믿지 않음 (P07).
+  # GitHub 자체 예약. 12/12~12/14 다섯 번 모두 실행 기록이 0건이라 믿지 않음 (P07).
   # 지우지 않고 보조로 남겨 둠. 돌게 되더라도 그날 뉴스가 있으면 건너뛰어서 겹치지 않음
   schedule:
     - cron: "17 22 * * *"   # 한국시간 07:17
     - cron: "43 23 * * *"   # 한국시간 08:43
-  # 실제 매일 실행은 외부 예약 서비스(cron-job.org)가 이 수동 실행을 API로 호출함
+  # 실제 매일 실행은 개인 서버의 상주 스크립트가 07:17·08:17(KST)에 이 수동 실행을 호출함
   workflow_dispatch:
     inputs:
       trigger:
-        description: "누가 실행했는지 (manual / cron-job.org)"
+        description: "누가 실행했는지 (manual / lab-server)"
         required: false
         default: "manual"
         type: string
