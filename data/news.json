@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T07:17:09+09:00",
-  "date": "2026-12-15",
+  "updated_at": "2026-12-16T01:02:52+09:00",
+  "date": "2026-12-16",
   "keywords": [
     "LLM",
     "언어모델",
@@ -27,25 +27,25 @@
   "message": null,
   "items": [
     {
-      "title": "[AI 모델 신작] 아이디오그램의 이미지 모델·자이프라의 확산 LLM 등 5종",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218439",
-      "published": "2026-12-14T16:25+09:00",
+      "title": "의사·환자 대화 듣고 진료기록 자동 작성…미소정보기술, 의료 특화 LLM ‘닥터M’ 공개",
+      "source": "인공지능신문",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43224",
+      "published": "2026-12-15T09:30+09:00",
       "keyword": "LLM"
     },
     {
-      "title": "스마트폰 앱 직접 조작하는 AI 비서…메멘토AI, 모바일 AI 에이전트 ‘클릭’ 출시",
+      "title": "병리 영상 속 세포 구분, 클릭 245번에서 단 3번으로…서울대 연구팀, 추가 학습 없는 세포 분할 AI 공개",
       "source": "인공지능신문",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43216",
-      "published": "2026-12-14T18:57+09:00",
-      "keyword": "출시"
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43227",
+      "published": "2026-12-15T11:08+09:00",
+      "keyword": "연구"
     },
     {
-      "title": "아모데이 \"출시하기에 너무 위험한 AI 모델은 아직 없어\"",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218442",
-      "published": "2026-12-14T17:50+09:00",
-      "keyword": "모델"
+      "title": "한국딥러닝, AI 에이전트 하반기 신규 수주액 4.6배 증가",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261215000442",
+      "published": "2026-12-15T18:18+09:00",
+      "keyword": "에이전트"
     }
   ]
 }
