@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T07:17:11+09:00",
-  "date": "2026-12-19",
+  "updated_at": "2026-12-20T07:17:11+09:00",
+  "date": "2026-12-20",
   "keywords": [
     "LLM",
     "언어모델",
@@ -27,25 +27,25 @@
   "message": null,
   "items": [
     {
-      "title": "UNIST, 해군·해병대 맞춤형 국방 AI 연구성과 공개…군 현장 실증 추진",
-      "source": "인공지능신문",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43311",
-      "published": "2026-12-18T14:48+09:00",
-      "keyword": "연구"
+      "title": "학계에 '죽은 인터넷' 그림자…\"AI논문 잡으려 구술발표 요구\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261219039900004",
+      "published": "2026-12-20T07:00+09:00",
+      "keyword": "논문"
     },
     {
-      "title": "한양대·고려대 연구진, AI 음성 대화 '개인정보 우려' 감소 확인",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261218000475",
-      "published": "2026-12-18T22:48+09:00",
-      "keyword": "연구"
+      "title": "메타, '뮤즈 글리머 1.5' 오픈 공개...노트북서 1조 매개변수 AI 넘어",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218638",
+      "published": "2026-12-19T12:10+09:00",
+      "keyword": "공개"
     },
     {
-      "title": "배경훈 부총리 “에이전틱 AI 시대 골든타임 놓쳐선 안 돼”…정부, 2027년 AI 에이전트 산업 육성 본격화",
+      "title": "알리바바, AI 모델 수익화 본격화…AI 모델·서비스 연간 환산 반복 매출 6조원 돌파",
       "source": "인공지능신문",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43313",
-      "published": "2026-12-18T17:43+09:00",
-      "keyword": "에이전트"
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43316",
+      "published": "2026-12-19T11:03+09:00",
+      "keyword": "모델"
     }
   ]
 }
