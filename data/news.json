@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T07:17:13+09:00",
-  "date": "2026-12-21",
+  "updated_at": "2026-12-22T07:17:14+09:00",
+  "date": "2026-12-22",
   "keywords": [
     "LLM",
     "언어모델",
@@ -27,25 +27,25 @@
   "message": null,
   "items": [
     {
-      "title": "\"AI가 수행한 과학 연구, 인간과 AI가 직접 검증한다\"…UC버클리, 개방형 연구 표준 플랫폼 오픈소스로",
-      "source": "인공지능신문",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43327",
-      "published": "2026-12-20T18:25+09:00",
-      "keyword": "오픈소스"
-    },
-    {
-      "title": "삼성전자, CES서 세탁건조기 '비스포크 AI 콤보' 신모델 공개",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261220011300003",
-      "published": "2026-12-20T10:00+09:00",
+      "title": "달파, 470억 시리즈A 유치…AI 에이전트 넘어 월드모델 승부수",
+      "source": "블로터",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=681993",
+      "published": "2026-12-21T15:56+09:00",
       "keyword": "모델"
     },
     {
-      "title": "LG전자, 990g 대화면 노트북 공개…온디바이스 AI 강화한 2027년형 그램 프로",
-      "source": "인공지능신문",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43326",
-      "published": "2026-12-20T18:04+09:00",
-      "keyword": "공개"
+      "title": "코오롱베니트, 스마트홈·모바일 앱에 AI 에이전트 적용 서비스 출시",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218692",
+      "published": "2026-12-21T12:26+09:00",
+      "keyword": "출시"
+    },
+    {
+      "title": "코난테크놀로지, AI 검색용 1.55B 경량 임베딩 모델 공개",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218672",
+      "published": "2026-12-21T11:43+09:00",
+      "keyword": "모델"
     }
   ]
 }
