@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T07:17:14+09:00",
-  "date": "2026-12-22",
+  "updated_at": "2026-12-23T07:17:14+09:00",
+  "date": "2026-12-23",
   "keywords": [
     "LLM",
     "언어모델",
@@ -27,25 +27,25 @@
   "message": null,
   "items": [
     {
-      "title": "달파, 470억 시리즈A 유치…AI 에이전트 넘어 월드모델 승부수",
-      "source": "블로터",
-      "url": "https://www.bloter.net/news/articleView.html?idxno=681993",
-      "published": "2026-12-21T15:56+09:00",
-      "keyword": "모델"
+      "title": "[국립경국대 AX대학원 출범] '경북형 AI 전환(AX) 인재 양성' 닻 올렸다",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261221000348",
+      "published": "2026-12-22T15:00+09:00",
+      "keyword": "대학원"
     },
     {
-      "title": "코오롱베니트, 스마트홈·모바일 앱에 AI 에이전트 적용 서비스 출시",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218692",
-      "published": "2026-12-21T12:26+09:00",
-      "keyword": "출시"
+      "title": "파일러, ICLR에 영상 이해 AI 기술 관련 논문 3편 채택",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261223000001",
+      "published": "2026-12-23T00:51+09:00",
+      "keyword": "논문"
     },
     {
-      "title": "코난테크놀로지, AI 검색용 1.55B 경량 임베딩 모델 공개",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218672",
-      "published": "2026-12-21T11:43+09:00",
-      "keyword": "모델"
+      "title": "[AI 리뷰] AI 시대 과학적 신뢰성에 경고등…취리히연방공과대, 'ICLR 2027' 제출 논문 65편서 심각한 수치 이상 발견",
+      "source": "인공지능신문",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43365",
+      "published": "2026-12-22T18:00+09:00",
+      "keyword": "논문"
     }
   ]
 }
