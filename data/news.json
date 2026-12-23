@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T07:17:14+09:00",
-  "date": "2026-12-23",
+  "updated_at": "2026-12-24T07:17:22+09:00",
+  "date": "2026-12-24",
   "keywords": [
     "LLM",
     "언어모델",
@@ -27,25 +27,25 @@
   "message": null,
   "items": [
     {
-      "title": "[국립경국대 AX대학원 출범] '경북형 AI 전환(AX) 인재 양성' 닻 올렸다",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261221000348",
-      "published": "2026-12-22T15:00+09:00",
-      "keyword": "대학원"
+      "title": "'GPT-에이다' 에이전트 200개, 학습 없이 73시간 만에 언어모델 제작",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218797",
+      "published": "2026-12-23T13:56+09:00",
+      "keyword": "언어모델"
     },
     {
-      "title": "파일러, ICLR에 영상 이해 AI 기술 관련 논문 3편 채택",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261223000001",
-      "published": "2026-12-23T00:51+09:00",
-      "keyword": "논문"
-    },
-    {
-      "title": "[AI 리뷰] AI 시대 과학적 신뢰성에 경고등…취리히연방공과대, 'ICLR 2027' 제출 논문 65편서 심각한 수치 이상 발견",
+      "title": "정답을 아는 AI가 잘 가르치는 것은 아니다…펜실베이니아대, 소형언어모델의 교육적 한계 확인",
       "source": "인공지능신문",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43365",
-      "published": "2026-12-22T18:00+09:00",
-      "keyword": "논문"
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43387",
+      "published": "2026-12-23T12:33+09:00",
+      "keyword": "언어모델"
+    },
+    {
+      "title": "문샷AI, 비용 낮추고 실무 능력 높인 ‘키미 K3.2 플래시’ 공개…100만 토큰 멀티모달 지원",
+      "source": "인공지능신문",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43385",
+      "published": "2026-12-23T11:36+09:00",
+      "keyword": "멀티모달"
     }
   ]
 }
