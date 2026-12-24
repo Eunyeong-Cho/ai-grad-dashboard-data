@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T07:17:22+09:00",
-  "date": "2026-12-24",
+  "updated_at": "2026-12-25T07:17:13+09:00",
+  "date": "2026-12-25",
   "keywords": [
     "LLM",
     "언어모델",
@@ -27,25 +27,25 @@
   "message": null,
   "items": [
     {
-      "title": "'GPT-에이다' 에이전트 200개, 학습 없이 73시간 만에 언어모델 제작",
+      "title": "中 즈푸AI, 루프 트랜스포머 기반 ‘GLM-5.4’ 오픈 웨이트 공개…차세대 AI 모델 경쟁",
+      "source": "인공지능신문",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43424",
+      "published": "2026-12-24T19:19+09:00",
+      "keyword": "모델"
+    },
+    {
+      "title": "앤트로픽, AI로 오픈소스 취약점 등 8만5000건 보고...25% 수정",
       "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218797",
-      "published": "2026-12-23T13:56+09:00",
-      "keyword": "언어모델"
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218850",
+      "published": "2026-12-24T16:14+09:00",
+      "keyword": "오픈소스"
     },
     {
-      "title": "정답을 아는 AI가 잘 가르치는 것은 아니다…펜실베이니아대, 소형언어모델의 교육적 한계 확인",
-      "source": "인공지능신문",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43387",
-      "published": "2026-12-23T12:33+09:00",
-      "keyword": "언어모델"
-    },
-    {
-      "title": "문샷AI, 비용 낮추고 실무 능력 높인 ‘키미 K3.2 플래시’ 공개…100만 토큰 멀티모달 지원",
-      "source": "인공지능신문",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43385",
-      "published": "2026-12-23T11:36+09:00",
-      "keyword": "멀티모달"
+      "title": "데이터라이즈, 챗GPT·클로드서 자사몰 데이터 분석하는 'MCP' 출시",
+      "source": "블로터",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682425",
+      "published": "2026-12-24T18:32+09:00",
+      "keyword": "출시"
     }
   ]
 }
