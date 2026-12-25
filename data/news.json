@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T07:17:13+09:00",
-  "date": "2026-12-25",
+  "updated_at": "2026-12-26T07:17:12+09:00",
+  "date": "2026-12-26",
   "keywords": [
     "LLM",
     "언어모델",
@@ -27,25 +27,25 @@
   "message": null,
   "items": [
     {
-      "title": "中 즈푸AI, 루프 트랜스포머 기반 ‘GLM-5.4’ 오픈 웨이트 공개…차세대 AI 모델 경쟁",
-      "source": "인공지능신문",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43424",
-      "published": "2026-12-24T19:19+09:00",
-      "keyword": "모델"
-    },
-    {
-      "title": "앤트로픽, AI로 오픈소스 취약점 등 8만5000건 보고...25% 수정",
+      "title": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
       "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218850",
-      "published": "2026-12-24T16:14+09:00",
-      "keyword": "오픈소스"
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218870",
+      "published": "2026-12-25T17:24+09:00",
+      "keyword": "공개"
     },
     {
-      "title": "데이터라이즈, 챗GPT·클로드서 자사몰 데이터 분석하는 'MCP' 출시",
-      "source": "블로터",
-      "url": "https://www.bloter.net/news/articleView.html?idxno=682425",
-      "published": "2026-12-24T18:32+09:00",
-      "keyword": "출시"
+      "title": "뉴욕주, AI 학습 데이터 공개 의무화...내년 1월1일까지",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218866",
+      "published": "2026-12-25T12:00+09:00",
+      "keyword": "공개"
+    },
+    {
+      "title": "연 30% 성장하는 신약개발AI 시장…\"바이오·AI시대, 韓에 기회\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224147700017",
+      "published": "2026-12-26T06:00+09:00",
+      "keyword": "AI"
     }
   ]
 }
