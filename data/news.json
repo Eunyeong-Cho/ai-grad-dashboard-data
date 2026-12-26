@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T07:17:12+09:00",
-  "date": "2026-12-26",
+  "updated_at": "2026-12-27T07:17:27+09:00",
+  "date": "2026-12-27",
   "keywords": [
     "LLM",
     "언어모델",
@@ -27,25 +27,25 @@
   "message": null,
   "items": [
     {
-      "title": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218870",
-      "published": "2026-12-25T17:24+09:00",
-      "keyword": "공개"
-    },
-    {
-      "title": "뉴욕주, AI 학습 데이터 공개 의무화...내년 1월1일까지",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218866",
-      "published": "2026-12-25T12:00+09:00",
-      "keyword": "공개"
-    },
-    {
-      "title": "연 30% 성장하는 신약개발AI 시장…\"바이오·AI시대, 韓에 기회\"",
+      "title": "[AI프리즘] AI비서의 '가성비 두뇌' 오픈모델…\"양날의 검 되나\"",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224147700017",
-      "published": "2026-12-26T06:00+09:00",
-      "keyword": "AI"
+      "url": "https://www.yna.co.kr/view/AKR20261224160700017",
+      "published": "2026-12-27T06:00+09:00",
+      "keyword": "모델"
+    },
+    {
+      "title": "[현장+] \"별풍선 넘어 AI\"…미래 그린 SOOP, 120억 청사진 공개",
+      "source": "블로터",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682465",
+      "published": "2026-12-26T20:48+09:00",
+      "keyword": "공개"
+    },
+    {
+      "title": "젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\"",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218890",
+      "published": "2026-12-26T20:33+09:00",
+      "keyword": "모델"
     }
   ]
 }
