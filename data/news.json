@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T07:17:27+09:00",
-  "date": "2026-12-27",
+  "updated_at": "2026-12-28T07:17:27+09:00",
+  "date": "2026-12-28",
   "keywords": [
     "LLM",
     "언어모델",
@@ -27,25 +27,25 @@
   "message": null,
   "items": [
     {
-      "title": "[AI프리즘] AI비서의 '가성비 두뇌' 오픈모델…\"양날의 검 되나\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224160700017",
-      "published": "2026-12-27T06:00+09:00",
-      "keyword": "모델"
-    },
-    {
-      "title": "[현장+] \"별풍선 넘어 AI\"…미래 그린 SOOP, 120억 청사진 공개",
-      "source": "블로터",
-      "url": "https://www.bloter.net/news/articleView.html?idxno=682465",
-      "published": "2026-12-26T20:48+09:00",
-      "keyword": "공개"
-    },
-    {
-      "title": "젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\"",
+      "title": "EU 독자 AI '유로파' 수개월 내 공개...미중 최첨단 모델 경쟁 도전",
       "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218890",
-      "published": "2026-12-26T20:33+09:00",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218903",
+      "published": "2026-12-27T18:46+09:00",
       "keyword": "모델"
+    },
+    {
+      "title": "AI가 만들어낸 가짜 논문 인용 급증...동료 평가도 절반 가까이 놓쳐",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218895",
+      "published": "2026-12-27T16:52+09:00",
+      "keyword": "논문"
+    },
+    {
+      "title": "국내서도 미공개 연구 AI 유출 의혹…과학계 덮친 'AI 딜레마'",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224165100017",
+      "published": "2026-12-27T08:00+09:00",
+      "keyword": "연구"
     }
   ]
 }
