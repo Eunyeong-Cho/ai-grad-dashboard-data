@@ -1,24 +1,6 @@
 {
   "shown": [
     {
-      "key": "팀네이버ai추론효율부터안전성까지기술혁신세계최고",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43211",
-      "title": "팀네이버, AI 추론 효율부터 안전성까지 기술 혁신…세계 최고 AI 학회 뉴립스서 논문 8편 채택",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "네이버카카오만난개인정보위ai에이전트지침연말공개",
-      "url": "https://www.bloter.net/news/articleView.html?idxno=681274",
-      "title": "네이버·카카오 만난 개인정보위, AI 에이전트 지침 연말 공개[현장+]",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "skt뉴립스cikm서초개인화ai추천논문잇따라채",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218393",
-      "title": "SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택",
-      "date": "2026-12-14"
-    },
-    {
       "key": "ai모델신작아이디오그램의이미지모델자이프라의확산",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218439",
       "title": "[AI 모델 신작] 아이디오그램의 이미지 모델·자이프라의 확산 LLM 등 5종",
@@ -269,6 +251,24 @@
       "url": "https://www.yna.co.kr/view/AKR20261224165100017",
       "title": "국내서도 미공개 연구 AI 유출 의혹…과학계 덮친 'AI 딜레마'",
       "date": "2026-12-28"
+    },
+    {
+      "key": "ai추론비용30달러로금융기관호스트25곳표적마이",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43455",
+      "title": "AI 추론 비용 30달러로 금융기관 호스트 25곳 표적…마이크로소프트, 에이전틱 AI 공격 실태 공개",
+      "date": "2026-12-29"
+    },
+    {
+      "key": "노트북서구동하는ai최첨단모델과코딩추론격차57개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218937",
+      "title": "노트북서 구동하는 AI, 최첨단 모델과 코딩·추론 격차 5~7개월",
+      "date": "2026-12-29"
+    },
+    {
+      "key": "로봇이학습할세상을만드는넥스트ai유니콘피직스심랩",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43448",
+      "title": "로봇이 학습할 세상을 만드는 ‘넥스트 AI 유니콘’ 피직스심랩…설립 7개월 만에 세계적 AI 학회 논문 2편 채택",
+      "date": "2026-12-29"
     }
   ]
 }
