@@ -1,24 +1,6 @@
 {
   "shown": [
     {
-      "key": "ai모델신작아이디오그램의이미지모델자이프라의확산",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218439",
-      "title": "[AI 모델 신작] 아이디오그램의 이미지 모델·자이프라의 확산 LLM 등 5종",
-      "date": "2026-12-15"
-    },
-    {
-      "key": "스마트폰앱직접조작하는ai비서메멘토ai모바일ai",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43216",
-      "title": "스마트폰 앱 직접 조작하는 AI 비서…메멘토AI, 모바일 AI 에이전트 ‘클릭’ 출시",
-      "date": "2026-12-15"
-    },
-    {
-      "key": "아모데이출시하기에너무위험한ai모델은아직없어",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218442",
-      "title": "아모데이 \"출시하기에 너무 위험한 AI 모델은 아직 없어\"",
-      "date": "2026-12-15"
-    },
-    {
       "key": "의사환자대화듣고진료기록자동작성미소정보기술의료특",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43224",
       "title": "의사·환자 대화 듣고 진료기록 자동 작성…미소정보기술, 의료 특화 LLM ‘닥터M’ 공개",
@@ -269,6 +251,24 @@
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43448",
       "title": "로봇이 학습할 세상을 만드는 ‘넥스트 AI 유니콘’ 피직스심랩…설립 7개월 만에 세계적 AI 학회 논문 2편 채택",
       "date": "2026-12-29"
+    },
+    {
+      "key": "아스테로모프ai논문검색모델아스테로랭크개발",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218977",
+      "title": "아스테로모프, AI 논문 검색 모델 '아스테로랭크' 개발",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "ai가쓰고심사하는논문과학자들의연구방식도닮아간다",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218966",
+      "title": "AI가 쓰고 심사하는 논문...과학자들의 연구 방식도 닮아간다",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "ai에이전트피클로자사몰쇼핑한다아임웹과제휴",
+      "url": "https://www.yna.co.kr/view/AKR20261229134600017",
+      "title": "AI 에이전트 피클로 자사몰 쇼핑한다…아임웹과 제휴",
+      "date": "2026-12-30"
     }
   ]
 }

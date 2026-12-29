@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T07:17:20+09:00",
-  "date": "2026-12-29",
+  "updated_at": "2026-12-30T07:17:28+09:00",
+  "date": "2026-12-30",
   "keywords": [
     "LLM",
     "언어모델",
@@ -27,25 +27,25 @@
   "message": null,
   "items": [
     {
-      "title": "AI 추론 비용 30달러로 금융기관 호스트 25곳 표적…마이크로소프트, 에이전틱 AI 공격 실태 공개",
-      "source": "인공지능신문",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43455",
-      "published": "2026-12-28T18:04+09:00",
-      "keyword": "공개"
-    },
-    {
-      "title": "노트북서 구동하는 AI, 최첨단 모델과 코딩·추론 격차 5~7개월",
+      "title": "아스테로모프, AI 논문 검색 모델 '아스테로랭크' 개발",
       "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218937",
-      "published": "2026-12-28T17:45+09:00",
-      "keyword": "모델"
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218977",
+      "published": "2026-12-29T16:18+09:00",
+      "keyword": "논문"
     },
     {
-      "title": "로봇이 학습할 세상을 만드는 ‘넥스트 AI 유니콘’ 피직스심랩…설립 7개월 만에 세계적 AI 학회 논문 2편 채택",
-      "source": "인공지능신문",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43448",
-      "published": "2026-12-28T17:08+09:00",
+      "title": "AI가 쓰고 심사하는 논문...과학자들의 연구 방식도 닮아간다",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218966",
+      "published": "2026-12-29T13:23+09:00",
       "keyword": "논문"
+    },
+    {
+      "title": "AI 에이전트 피클로 자사몰 쇼핑한다…아임웹과 제휴",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261229134600017",
+      "published": "2026-12-29T16:05+09:00",
+      "keyword": "에이전트"
     }
   ]
 }
