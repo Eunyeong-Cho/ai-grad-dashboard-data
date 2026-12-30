@@ -1,24 +1,6 @@
 {
   "shown": [
     {
-      "key": "의사환자대화듣고진료기록자동작성미소정보기술의료특",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43224",
-      "title": "의사·환자 대화 듣고 진료기록 자동 작성…미소정보기술, 의료 특화 LLM ‘닥터M’ 공개",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "병리영상속세포구분클릭245번에서단3번으로서울대",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43227",
-      "title": "병리 영상 속 세포 구분, 클릭 245번에서 단 3번으로…서울대 연구팀, 추가 학습 없는 세포 분할 AI 공개",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "한국딥러닝ai에이전트하반기신규수주액46배증가",
-      "url": "https://www.etnews.com/20261215000442",
-      "title": "한국딥러닝, AI 에이전트 하반기 신규 수주액 4.6배 증가",
-      "date": "2026-12-16"
-    },
-    {
       "key": "전체객체의10만라벨링해도ai탐지정확도높인다메이",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43251",
       "title": "전체 객체의 10%만 라벨링해도 AI 탐지 정확도 높인다…메이사, 비전언어모델 기반 학습 데이터 검증 기술 개발",
@@ -269,6 +251,24 @@
       "url": "https://www.yna.co.kr/view/AKR20261229134600017",
       "title": "AI 에이전트 피클로 자사몰 쇼핑한다…아임웹과 제휴",
       "date": "2026-12-30"
+    },
+    {
+      "key": "여러토큰을한번에생성검증한다래블업독자디퓨전언어모",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43499",
+      "title": "여러 토큰을 한 번에 생성·검증한다…래블업, 독자 디퓨전 언어모델 ‘미르’ 공개",
+      "date": "2026-12-31"
+    },
+    {
+      "key": "46조프론티어ai오픈소스대신빗장최상위모델비공개",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682873",
+      "title": "4.6조 '프론티어 AI', 오픈소스 대신 '빗장'…최상위 모델 '비공개'",
+      "date": "2026-12-31"
+    },
+    {
+      "key": "중국아이패드서도대화하며일하는ai에이전트오픈소스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219026",
+      "title": "중국, 아이패드서도 대화하며 일하는 AI 에이전트 오픈소스 공개",
+      "date": "2026-12-31"
     }
   ]
 }

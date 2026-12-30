@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T07:17:28+09:00",
-  "date": "2026-12-30",
+  "updated_at": "2026-12-31T08:48:07+09:00",
+  "date": "2026-12-31",
   "keywords": [
     "LLM",
     "언어모델",
@@ -27,25 +27,25 @@
   "message": null,
   "items": [
     {
-      "title": "아스테로모프, AI 논문 검색 모델 '아스테로랭크' 개발",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218977",
-      "published": "2026-12-29T16:18+09:00",
-      "keyword": "논문"
+      "title": "여러 토큰을 한 번에 생성·검증한다…래블업, 독자 디퓨전 언어모델 ‘미르’ 공개",
+      "source": "인공지능신문",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43499",
+      "published": "2026-12-30T19:24+09:00",
+      "keyword": "언어모델"
     },
     {
-      "title": "AI가 쓰고 심사하는 논문...과학자들의 연구 방식도 닮아간다",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218966",
-      "published": "2026-12-29T13:23+09:00",
-      "keyword": "논문"
+      "title": "4.6조 '프론티어 AI', 오픈소스 대신 '빗장'…최상위 모델 '비공개'",
+      "source": "블로터",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682873",
+      "published": "2026-12-30T18:17+09:00",
+      "keyword": "오픈소스"
     },
     {
-      "title": "AI 에이전트 피클로 자사몰 쇼핑한다…아임웹과 제휴",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261229134600017",
-      "published": "2026-12-29T16:05+09:00",
-      "keyword": "에이전트"
+      "title": "중국, 아이패드서도 대화하며 일하는 AI 에이전트 오픈소스 공개",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219026",
+      "published": "2026-12-30T16:47+09:00",
+      "keyword": "오픈소스"
     }
   ]
 }
