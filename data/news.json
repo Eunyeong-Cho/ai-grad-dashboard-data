@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T08:48:07+09:00",
-  "date": "2026-12-31",
+  "updated_at": "2027-01-01T07:17:08+09:00",
+  "date": "2027-01-01",
   "keywords": [
     "LLM",
     "언어모델",
@@ -27,25 +27,25 @@
   "message": null,
   "items": [
     {
-      "title": "여러 토큰을 한 번에 생성·검증한다…래블업, 독자 디퓨전 언어모델 ‘미르’ 공개",
+      "title": "논문 검색부터 신약·단백질 설계까지…문샷 AI, 과학연구 에이전트 공개",
       "source": "인공지능신문",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43499",
-      "published": "2026-12-30T19:24+09:00",
-      "keyword": "언어모델"
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43508",
+      "published": "2026-12-31T11:19+09:00",
+      "keyword": "논문"
     },
     {
-      "title": "4.6조 '프론티어 AI', 오픈소스 대신 '빗장'…최상위 모델 '비공개'",
-      "source": "블로터",
-      "url": "https://www.bloter.net/news/articleView.html?idxno=682873",
-      "published": "2026-12-30T18:17+09:00",
-      "keyword": "오픈소스"
+      "title": "\"산업 전문가를 AI 혁신 리더로\"…고려사이버대, 인공지능대학원 개원·첫 신입생 모집",
+      "source": "인공지능신문",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43482",
+      "published": "2026-12-30T10:54+09:00",
+      "keyword": "대학원"
     },
     {
-      "title": "중국, 아이패드서도 대화하며 일하는 AI 에이전트 오픈소스 공개",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219026",
-      "published": "2026-12-30T16:47+09:00",
-      "keyword": "오픈소스"
+      "title": "[뚫는AI 막는AI] ③ AI가 24시간 직접 공격…에이전트도 해킹 표적",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224155600017",
+      "published": "2027-01-01T07:13+09:00",
+      "keyword": "에이전트"
     }
   ]
 }

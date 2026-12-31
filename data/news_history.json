@@ -1,24 +1,6 @@
 {
   "shown": [
     {
-      "key": "전체객체의10만라벨링해도ai탐지정확도높인다메이",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43251",
-      "title": "전체 객체의 10%만 라벨링해도 AI 탐지 정확도 높인다…메이사, 비전언어모델 기반 학습 데이터 검증 기술 개발",
-      "date": "2026-12-17"
-    },
-    {
-      "key": "라인플러스코딩없이10분만에ai에이전트구축액트엔",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43246",
-      "title": "라인플러스, 코딩 없이 10분 만에 AI 에이전트 구축…‘액트엔진 AI’ SaaS 공개 베타 출시",
-      "date": "2026-12-17"
-    },
-    {
-      "key": "ai에이전트내놓자주가네카오기존수익모델잠식딜레마",
-      "url": "https://www.yna.co.kr/view/AKR20261216167000008",
-      "title": "AI 에이전트 내놓자 주가↓…네카오 '기존 수익모델 잠식' 딜레마",
-      "date": "2026-12-17"
-    },
-    {
       "key": "ai가풀어낸수학난제mit는증명검증타오는해설논문",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218577",
       "title": "AI가 풀어낸 수학 난제...MIT는 증명 검증·타오는 해설 논문 공개",
@@ -269,6 +251,24 @@
       "url": "https://www.aitimes.com/news/articleView.html?idxno=219026",
       "title": "중국, 아이패드서도 대화하며 일하는 AI 에이전트 오픈소스 공개",
       "date": "2026-12-31"
+    },
+    {
+      "key": "논문검색부터신약단백질설계까지문샷ai과학연구에이",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43508",
+      "title": "논문 검색부터 신약·단백질 설계까지…문샷 AI, 과학연구 에이전트 공개",
+      "date": "2027-01-01"
+    },
+    {
+      "key": "산업전문가를ai혁신리더로고려사이버대인공지능대학",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43482",
+      "title": "\"산업 전문가를 AI 혁신 리더로\"…고려사이버대, 인공지능대학원 개원·첫 신입생 모집",
+      "date": "2027-01-01"
+    },
+    {
+      "key": "뚫는ai막는ai③ai가24시간직접공격에이전트도",
+      "url": "https://www.yna.co.kr/view/AKR20261224155600017",
+      "title": "[뚫는AI 막는AI] ③ AI가 24시간 직접 공격…에이전트도 해킹 표적",
+      "date": "2027-01-01"
     }
   ]
 }
