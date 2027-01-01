@@ -1,24 +1,6 @@
 {
   "shown": [
     {
-      "key": "ai가풀어낸수학난제mit는증명검증타오는해설논문",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218577",
-      "title": "AI가 풀어낸 수학 난제...MIT는 증명 검증·타오는 해설 논문 공개",
-      "date": "2026-12-18"
-    },
-    {
-      "key": "하나의ai보다협업하는ai가강하다퍼플렉시티321",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43294",
-      "title": "\"하나의 AI보다 협업하는 AI가 강하다\"…퍼플렉시티, 3210억 파라미터 멀티에이전트 AI 공개",
-      "date": "2026-12-18"
-    },
-    {
-      "key": "ai서비스별최적차세대메모리는sk하이닉스국제학회",
-      "url": "https://www.yna.co.kr/view/AKR20261217134300003",
-      "title": "AI 서비스별 최적 차세대 메모리는…SK하이닉스 국제학회 논문",
-      "date": "2026-12-18"
-    },
-    {
       "key": "unist해군해병대맞춤형국방ai연구성과공개군현",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43311",
       "title": "UNIST, 해군·해병대 맞춤형 국방 AI 연구성과 공개…군 현장 실증 추진",
@@ -269,6 +251,24 @@
       "url": "https://www.yna.co.kr/view/AKR20261224155600017",
       "title": "[뚫는AI 막는AI] ③ AI가 24시간 직접 공격…에이전트도 해킹 표적",
       "date": "2027-01-01"
+    },
+    {
+      "key": "中주도오픈웨이트ai시장에美스타트업의도전리버ai",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43526",
+      "title": "中 주도 오픈 웨이트 AI 시장에 美 스타트업의 도전…'리버AI', 2조6600억 매개변수 모델 공개",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "에피소드컴퍼니휴먼에이ai제작플랫폼공개콘텐츠ax",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=683022",
+      "title": "에피소드컴퍼니·휴먼에이, AI 제작 플랫폼 공개…콘텐츠 AX 추진",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "브레인크루25억원시리즈a투자유치기업용ai에이전",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43522",
+      "title": "브레인크루, 25억원 시리즈 A 투자 유치…기업용 AI 에이전트 시장 공략 가속",
+      "date": "2027-01-02"
     }
   ]
 }

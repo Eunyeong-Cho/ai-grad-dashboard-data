@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T07:17:08+09:00",
-  "date": "2027-01-01",
+  "updated_at": "2027-01-02T07:17:08+09:00",
+  "date": "2027-01-02",
   "keywords": [
     "LLM",
     "언어모델",
@@ -27,24 +27,24 @@
   "message": null,
   "items": [
     {
-      "title": "논문 검색부터 신약·단백질 설계까지…문샷 AI, 과학연구 에이전트 공개",
+      "title": "中 주도 오픈 웨이트 AI 시장에 美 스타트업의 도전…'리버AI', 2조6600억 매개변수 모델 공개",
       "source": "인공지능신문",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43508",
-      "published": "2026-12-31T11:19+09:00",
-      "keyword": "논문"
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43526",
+      "published": "2027-01-01T21:15+09:00",
+      "keyword": "모델"
     },
     {
-      "title": "\"산업 전문가를 AI 혁신 리더로\"…고려사이버대, 인공지능대학원 개원·첫 신입생 모집",
-      "source": "인공지능신문",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43482",
-      "published": "2026-12-30T10:54+09:00",
-      "keyword": "대학원"
+      "title": "에피소드컴퍼니·휴먼에이, AI 제작 플랫폼 공개…콘텐츠 AX 추진",
+      "source": "블로터",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=683022",
+      "published": "2027-01-01T21:43+09:00",
+      "keyword": "공개"
     },
     {
-      "title": "[뚫는AI 막는AI] ③ AI가 24시간 직접 공격…에이전트도 해킹 표적",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224155600017",
-      "published": "2027-01-01T07:13+09:00",
+      "title": "브레인크루, 25억원 시리즈 A 투자 유치…기업용 AI 에이전트 시장 공략 가속",
+      "source": "인공지능신문",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43522",
+      "published": "2027-01-01T12:33+09:00",
       "keyword": "에이전트"
     }
   ]
